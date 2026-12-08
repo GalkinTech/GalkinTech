@@ -1,21 +1,24 @@
-Привет! Я **Александр Галкин** — техлид и продакт, который превращает идеи в работающие продукты.  
-Создаю и развиваю цифровые платформы, совмещая **ИИ, автоматизацию и продуманную архитектуру**.
+# Александр Галкин
 
-💡 Автор проектов:  
-- **GoMVP** — платформа на основе ИИ для генерации MVP, прототипов и документации.  
-- **HolidayGreetings** — Telegram-бот для персональных поздравлений и вишлистов.
+Я техлид и продакт. Развиваю GoMVP, где предприниматели запускают сайты и принимают первые заявки. Для API-хакатона ВТБ я собрал стенд из трёх банков, а для ресторанов — голосового ИИ-агента, который передаёт оплаченный заказ в кассу.
 
-⚙️ Основные направления:  
-`Открытый банкинг` · `ИИ-агенты` · `Микросервисы` · `DevOps` · `Управление продуктами`
+## Проекты
 
----
+| Проект | Что можно посмотреть |
+| --- | --- |
+| [**GoMVP**](projects/gomvp/README.md) | Как из описания услуги получается сайт с формой заявки. В кейсе — опубликованный сайт ландшафтного архитектора и схема генерации. |
+| [**Шейфиус — ИИ-агент для ресторанов**](projects/sheifius/README.md) | Гость заказывает голосом или в чате. В ролике видно путь от чая за столом до оплаченного заказа в тестовой кассе. |
+| [**Цифровой холодильник — учёт продуктов**](projects/digital-fridge/README.md) | Что есть дома и что докупить к ужину? Пример расчёта по рецепту, остаткам и срокам годности. |
+| [**Ценолов**](projects/cenolov/README.md) | Помощник для покупок в Telegram. Сравнивает магазины, следит за ценой товара и сообщает, когда она опускается до заданной суммы. |
+| [**Bank-in-a-Box**](projects/bank-in-a-box/README.md) | Участники хакатона подключали свои приложения к банкам-эмуляторам. Около 1,5 млн вызовов API за месяц. Открытый код, архитектура и разбор на Хабре. |
 
-Hi, I’m **Alex Galkin** — a product-minded tech lead passionate about turning ideas into working products.  
-I build and scale digital platforms that combine **AI, automation, and well-designed architecture**.
+Ещё один мой проект — **HolidayGreetings**, Telegram-бот для персональных поздравлений, открыток и списков желаний.
 
-💡 Creator of:  
-- **GoMVP** — AI platform that generates MVPs, prototypes, and documentation.  
-- **HolidayGreetings** — Telegram bot for personalized greetings and wishlists.
+<details>
+<summary>About me in English</summary>
 
-⚙️ Focus areas:  
-`Open Banking` · `AI Agents` · `Microservices` · `DevOps` · `Product Management`
+I’m Alex Galkin, a product-minded tech lead working on AI products and open banking. I build GoMVP, a service that helps entrepreneurs publish a website and collect leads. For VTB’s API hackathon, I built a three-bank sandbox where teams could test transfers between banks. Participants made around 1.5 million API calls over the month.
+
+[Try GoMVP](https://gomvp.ru/) · [Explore Bank-in-a-Box on GitHub](https://github.com/GalkinTech/bank-in-a-box)
+
+</details>
