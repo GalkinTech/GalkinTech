@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md)
 
-I’m a product lead and engineer working on AI products and open banking. I founded GoMVP to help entrepreneurs publish a website and collect their first leads. For VTB’s API hackathon, I built a three-bank sandbox that handled about 1.5 million API calls in a month. For restaurants, I built a voice agent that takes orders at the table and sends paid orders to the point-of-sale system.
+I’m Alex Galkin, a tech lead and product builder. I currently build GoMVP, a platform that helps entrepreneurs launch websites and collect their first leads. I previously worked on open banking at VTB, where I built a three-bank sandbox for its API hackathon. Participants made about 1.5 million API calls in a month. I also built a voice agent for restaurants that takes orders at the table and sends paid orders to the point-of-sale system.
 
 ## Projects
 
@@ -22,7 +22,7 @@ I’m a product lead and engineer working on AI products and open banking. I fou
 
 **Александр Галкин**
 
-Я техлид и продакт, работаю с ИИ-продуктами и открытым банкингом. Я основал GoMVP, где предприниматели запускают сайты и принимают первые заявки. Для API-хакатона ВТБ я собрал стенд из трёх банков, к которому участники за месяц сделали около 1,5 млн вызовов API. Для ресторанов разработал голосового ИИ-агента, который принимает заказ за столом и передаёт его в кассу после оплаты.
+Я Александр Галкин, техлид и продакт. Сейчас развиваю GoMVP, платформу, где предприниматели запускают сайты и принимают первые заявки. Раньше в ВТБ я работал над открытым банкингом и собрал для API-хакатона песочницу из трёх банков. За месяц участники сделали около 1,5 млн вызовов API. Для ресторанов я разработал голосового ИИ-агента, который принимает заказ за столом и передаёт его в кассу после оплаты.
 
 ## Проекты
 
