@@ -1,0 +1,19 @@
+@startuml
+!include <C4/C4_Context>
+skinparam backgroundColor #FFFFFF
+skinparam defaultFontName Helvetica
+skinparam dpi 125
+UpdateElementStyle("person", $bgColor="#573443", $borderColor="#573443")
+UpdateElementStyle("system", $bgColor="#753B4C", $borderColor="#753B4C")
+UpdateElementStyle("external_system", $bgColor="#455C60", $borderColor="#455C60")
+Person(guest, "Гость", "Заказывает за столом")
+Person(admin, "Администратор ресторана", "Подключает своё заведение")
+System(agent, "Шефиус", "Виртуальный официант. Ведёт диалог, собирает заказ и сверяет оплату.")
+System_Ext(pay, "Платёжный сервис", "ЮKassa в прототипе")
+System_Ext(pos, "Касса ресторана", "iiko или r_keeper")
+Rel_D(guest, agent, "Выбирает блюда и получает ссылку", "Telegram / веб-виджет")
+Rel_D(admin, agent, "Настраивает магазин, кассу и столы")
+Rel_D(agent, pay, "Создаёт платёж и проверяет статус и сумму", "MCP ЮKassa")
+Rel_D(agent, pos, "Сверяет заказ с меню и передаёт блюда, стол и предоплату", "iikoCloud / White Server")
+Rel_D(guest, pay, "Оплачивает заказ по ссылке")
+@enduml
