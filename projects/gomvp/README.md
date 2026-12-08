@@ -15,11 +15,11 @@ FotoDoc is a live ID photo service. GoMVP generated the site from its creator’
 | Project workspace | Website analytics | Yandex Direct |
 | :---: | :---: | :---: |
 | <a href="./fotodoc-workspace.webp"><img src="./fotodoc-workspace.webp" height="100" alt="Open FotoDoc’s chat brief and website preview" /></a> | <a href="./fotodoc-analytics.png"><img src="./analytics-thumbnail.png" height="100" alt="Open the conversion funnel and visitor chart" /></a> | <a href="./fotodoc-direct.png"><img src="./fotodoc-direct.png" height="100" alt="Open the search campaign funnel" /></a> |
-| The brief, reference and generated site | Photo selection, processed preview and payment · 2–8 December | Ad impressions, clicks and purchase goals · 17–23 November |
+| The brief, reference and generated site | Photo selection, processed preview and payment · 2 to 8 December | Ad impressions, clicks and purchase goals · 17 to 23 November |
 
 Select a thumbnail for the full screenshot.
 
-**Results for 17–23 November 2026.** Yandex Metrica recorded 360 visits. In 145 of them the visitor selected a photo, and in 72 they saw the processed preview. Across all channels, GoMVP processed **10 payments totalling ₽1,990**. The search campaign received 342 clicks from 2,476 impressions that week. Yandex Direct attributed four visits that reached the purchase goal to that campaign.
+**Results for 17 to 23 November 2026.** Yandex Metrica recorded 360 visits. In 145 of them the visitor selected a photo, and in 72 they saw the processed preview. Across all channels, GoMVP processed **10 payments totalling ₽1,990**. The search campaign received 342 clicks from 2,476 impressions that week. Yandex Direct attributed four visits that reached the purchase goal to that campaign.
 
 ## GoMVP architecture
 
