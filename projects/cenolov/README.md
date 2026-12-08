@@ -1,30 +1,32 @@
-# Ценолов
+# Cenolov · Price tracker
 
-Помощник для покупок в Telegram. Добавляешь товар и указываешь цену, по которой готов его купить. Ценолов следит за предложениями магазинов, учитывает акции и присылает уведомление, когда появляется подходящая цена.
+**English** · [Русский](README.ru.md)
 
-## Когда покупать кофе?
+Add an item in Telegram and set the price you’re willing to pay. Cenolov tracks offers from different stores, factors in promotions and sends an alert when an offer meets your target.
 
-В списке видно, какие товары уже достигли целевой цены. Нажатие на кофе раскрывает историю и предложения двух магазинов. При цели 350 ₽ за пачку первое предложение, 340 ₽, уже подходит. Во втором магазине та же пачка стоит 365 ₽.
+## When should I buy the coffee?
 
-<a href="watchlist-iphone.png"><img src="watchlist-iphone.png" width="290" alt="Список отслеживаемых товаров в Ценолове. Кофе и спагетти уже стоят дешевле заданной цели."></a>
-<a href="price-iphone.png"><img src="price-iphone.png" width="290" alt="Открытая карточка кофе. На графике цена снизилась до 340 рублей, под графиком видны оба магазина."></a>
+The watchlist shows which items have reached their target. Tap the coffee to see its price history and compare two stores. With a target of ₽350 a bag, the first store’s offer of ₽340 qualifies. The same bag costs ₽365 at the second store.
 
-[Список товаров](watchlist-iphone.png) · [Карточка кофе](price-iphone.png)
+<a href="watchlist-iphone.png"><img src="watchlist-iphone.png" width="290" alt="Cenolov watchlist. Coffee and spaghetti are both below their target prices."></a>
+<a href="price-iphone.png"><img src="price-iphone.png" width="290" alt="Coffee details. The chart falls to ₽340 and the two store prices appear below it."></a>
 
-*Мобильный веб-интерфейс Telegram Mini App. Названия магазинов и цены в примере условные.*
+[Watchlist](watchlist-iphone.png) · [Coffee price history](price-iphone.png)
 
-## Как сравниваются предложения
+*Screens from the Telegram Mini App. The store names and prices are examples.*
 
-Я собрал поиск, расчёт цены за единицу и историю наблюдений в одном сервисе. Цена на ценнике бывает обманчива: если четыре одинаковые упаковки по 200 ₽ продаются по акции «2+2», весь комплект стоит 400 ₽, а одна упаковка обходится в 100 ₽. При сравнении важны и цена за единицу, и количество, которое придётся купить.
+## Comparing offers
+
+I brought product search, unit pricing and price history into one service. Suppose four identical packs normally cost ₽200 each and a store is running a “buy two, get two free” promotion. The basket costs ₽400, or ₽100 per pack. The comparison needs to account for both that unit price and the four packs you have to take home.
 
 ```mermaid
 flowchart LR
-    A["Предложения магазинов"] --> B["Цена за единицу с учётом акции"]
-    B --> C["История и сравнение с целью"]
-    C --> D["Уведомление в Telegram"]
-    C --> E["График в мини-приложении"]
+    A["Store offers"] --> B["Unit price after promotions"]
+    B --> C["Price history and target comparison"]
+    C --> D["Telegram alert"]
+    C --> E["Chart in the Mini App"]
 ```
 
-**Стек:** Python, Telegram Bot API, Telegram Mini App, JavaScript, расширение Chrome для работы с витринами.
+**Stack** · Python, Telegram Bot API, Telegram Mini App, JavaScript and a Chrome extension for reading store listings.
 
-[Откуда берётся семейный список покупок](../digital-fridge/README.md) · [← Все проекты](../../README.md)
+[How Digital Fridge builds the household shopping list](../digital-fridge/README.md) · [← All projects](../../README.md)

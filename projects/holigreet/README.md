@@ -1,35 +1,39 @@
-# HoliGreet — бот-поздравлятор
+# HoliGreet · Birthday greetings bot
 
-Когда приближается день рождения друга, HoliGreet напоминает о нём в Telegram. В том же чате можно попросить поздравление своими словами или отправить фотографию и выбрать стиль для открытки. Для пожеланий, которые хочется подобрать точнее, я сделал мини-приложение с настройками текста и списками подарков.
+**English** · [Русский](README.ru.md)
 
-**[Открыть @HolidayGreetings_bot в Telegram](https://t.me/HolidayGreetings_bot)**
+When a friend’s birthday is coming up, HoliGreet sends a Telegram reminder. In the same chat you can describe the greeting you have in mind, or send a photo and choose a style for a card. I built a Mini App for people who want finer control over the wording or want to share a gift list.
 
-## Поздравление для одного человека
+**[Open @HolidayGreetings_bot in Telegram](https://t.me/HolidayGreetings_bot)**
 
-Допустим, у Ани день рождения. Мы вместе рисуем акварелью, а в прошлый раз утки разогнали всех птиц, которых мы пытались зарисовать. В чате достаточно одной просьбы:
+## A birthday message for one person
 
-> Напиши короткое поздравление для моей подруги Ани. Вспомни нашу вылазку с акварелью к озеру и предложи повторить в субботу.
+Suppose it’s my friend Anya’s birthday. We paint watercolours together. Last time we went out sketching, the ducks chased away all the birds we were trying to draw. Here’s what I could ask in the chat.
 
-В мини-приложении я могу задать имя, повод, наши отношения и добавить эту историю в свободное описание. Готовый вариант можно скопировать, сократить или добавить юмора.
+> Write a short birthday message for my friend Anya. Mention our sketching trip to the lake and suggest we go again on Saturday.
 
-<a href="form-iphone.png"><img src="form-iphone.png" width="275" alt="Форма поздравления для Ани с поводом, отношениями и личным воспоминанием о рисовании у озера."></a>
-<a href="greeting-iphone.png"><img src="greeting-iphone.png" width="275" alt="Пример поздравления для Ани с приглашением к озеру. Под текстом — кнопки смены длины и тона."></a>
+In the Mini App I can enter her name, the occasion, our relationship and the story in my own words. I can copy the result, shorten it or ask for more humour.
 
-## Открытка и подарок к тому же празднику
+<a href="form-iphone.png"><img src="form-iphone.png" width="275" alt="Greeting form for Anya, with her birthday, our friendship and the memory of painting by the lake."></a>
+<a href="greeting-iphone.png"><img src="greeting-iphone.png" width="275" alt="Birthday message inviting Anya back to the lake. Buttons underneath can shorten it, add humour or make it more formal."></a>
 
-Для открытки можно описать сцену: два этюдника у воды, термос и раскрытый скетчбук. В мини-приложении выбираешь стиль иллюстрации. В Telegram есть и другой путь — прислать своё фото и попросить обработать его, например, под акварель.
+The example on the right reads: “Happy birthday, Anya! Remember unpacking our paint boxes by the lake, only for the ducks to chase off all our ‘models’? Here’s to more mornings like that, with paint on your fingers, a flask within reach and time to sit and draw. Same again on Saturday? I’ll bring the coffee.”
 
-Списком желаний Аня может поделиться по ссылке. Гость видит, что дорожную кисть уже забронировали, а скетчбук ещё свободен. После входа он может забронировать подарок.
+## A card and a gift for the same birthday
 
-<a href="postcard-iphone.png"><img src="postcard-iphone.png" width="275" alt="Форма открытки с описанием этюдников у озера и выбором стиля иллюстрации."></a>
-<a href="wishlist-iphone.png"><img src="wishlist-iphone.png" width="275" alt="Вишлист «Анин день рождения» со свободным скетчбуком и забронированной дорожной кистью."></a>
+For the card, I can describe two paint boxes by the water, a flask and Anya’s open sketchbook, then choose an illustration style. In Telegram I can also send my own photo and ask the bot to turn it into a watercolour.
 
-*Скриншоты сняты с локальной версии мини-приложения. Аня, текст поздравления и её вишлист — демонстрационные примеры.*
+Anya can share her wish list with a link. A guest can see that someone has reserved the travel brush and the sketchbook is still available. After signing in, they can reserve a gift.
 
-## Как это работает
+<a href="postcard-iphone.png"><img src="postcard-iphone.png" width="275" alt="Card design form with the lakeside scene and a choice of illustration styles."></a>
+<a href="wishlist-iphone.png"><img src="wishlist-iphone.png" width="275" alt="Anya’s birthday wish list. The watercolour sketchbook is available and the travel brush is reserved."></a>
 
-Я связал Telegram-бота и веб-интерфейс с одним API. Бот принимает сообщения и фотографии, а мини-приложение передаёт параметры поздравления. Сервер обращается к OpenAI за текстом или изображением. Даты рождения, списки желаний и бронирования хранятся в PostgreSQL. Отдельный процесс проверяет календарь и отправляет напоминания в Telegram.
+*Screenshots from a local instance of the Mini App. Anya, her greeting and her wish list are demonstration data.*
 
-**Стек:** Python, pyTelegramBotAPI, FastAPI, SQLAlchemy, PostgreSQL, Next.js, React и OpenAI API.
+## How it works
 
-[← Все проекты Александра Галкина](../../README.md)
+I connected the Telegram bot and the web interface to a shared API. The bot accepts messages and photos, while the Mini App sends structured greeting options. The server calls OpenAI for text or images. PostgreSQL stores birthdays, wish lists and reservations. A separate worker checks the calendar and sends reminders through Telegram.
+
+**Stack** · Python, pyTelegramBotAPI, FastAPI, SQLAlchemy, PostgreSQL, Next.js, React and the OpenAI API.
+
+[← All projects by Alex Galkin](../../README.md)

@@ -1,61 +1,63 @@
-# GoMVP · ИИ-платформа для проверки бизнес-идей
+# GoMVP · An AI platform for testing business ideas
 
-Предприниматель описывает услугу в чате, выбирает дизайн и публикует сайт. Когда посетитель оставляет заявку, она появляется в кабинете, а владельцу приходит уведомление в Telegram или по почте. В том же проекте можно изучить рынок, собрать бизнес-модель и разработать прототип приложения.
+**English** · [Русский](README.ru.md)
 
-**Моя роль.** Я основал GoMVP и развил его из Telegram-бота в веб-платформу. Разработал агентный слой генерации, который переводит запрос из чата в последовательность действий над проектом. GoMVP v2.0 занял **1-е место среди продуктов месяца** на [Product Radar](https://productradar.ru/product/gomvp-v2-0/).
+An entrepreneur describes a service in chat, chooses a design and publishes a website. When a visitor submits an enquiry, it appears in the dashboard and the owner gets a notification in Telegram or by email. In the same project, the owner can research the market, build a business model and prototype an app.
 
-[Попробовать GoMVP](https://gomvp.ru/) · [Открыть Фотодок](https://fotodoc.gomvp.ru/)
+**My role.** I founded GoMVP and grew it from a Telegram bot into a web platform. I built the agents that turn a chat request into a sequence of changes to the project. GoMVP v2.0 ranked **first among the products of the month** on [Product Radar](https://productradar.ru/product/gomvp-v2-0/).
 
-## Пример проекта на GoMVP · Фотодок
+[Try GoMVP](https://gomvp.ru/) · [Open FotoDoc](https://fotodoc.gomvp.ru/)
 
-«Фотодок» – работающий сервис фото на документы. GoMVP сгенерировал сайт по заданию автора в чате. Автор опубликовал его на платформе и подключил приём платежей. Посетитель загружает селфи, смотрит образец и может оплатить готовый файл.
+## Built on GoMVP · FotoDoc
 
-| Рабочее окно | Аналитика сайта | Яндекс Директ |
+FotoDoc is a live ID photo service. GoMVP generated the site from its creator’s chat brief. The creator published it on the platform and connected payment processing. A visitor uploads a selfie, checks the preview and can pay for the finished file.
+
+| Project workspace | Website analytics | Yandex Direct |
 | :---: | :---: | :---: |
-| <a href="./fotodoc-workspace.webp"><img src="./fotodoc-workspace.webp" height="100" alt="Открыть чат и превью Фотодока" /></a> | <a href="./fotodoc-analytics.png"><img src="./analytics-thumbnail.png" height="100" alt="Открыть воронку сайта и график посетителей" /></a> | <a href="./fotodoc-direct.png"><img src="./fotodoc-direct.png" height="100" alt="Открыть воронку поисковой кампании" /></a> |
-| Задание, референс и результат | Выбор фото, образец и оплата · 2–8 декабря | Показы, клики и цель покупки · 17–23 ноября |
+| <a href="./fotodoc-workspace.webp"><img src="./fotodoc-workspace.webp" height="100" alt="Open FotoDoc’s chat brief and website preview" /></a> | <a href="./fotodoc-analytics.png"><img src="./analytics-thumbnail.png" height="100" alt="Open the conversion funnel and visitor chart" /></a> | <a href="./fotodoc-direct.png"><img src="./fotodoc-direct.png" height="100" alt="Open the search campaign funnel" /></a> |
+| The brief, reference and generated site | Photo selection, processed preview and payment · 2–8 December | Ad impressions, clicks and purchase goals · 17–23 November |
 
-Нажмите на миниатюру, чтобы открыть полный снимок.
+Select a thumbnail for the full screenshot.
 
-**Результат за 17–23 ноября 2026 года.** Метрика зарегистрировала 360 визитов. В 145 из них посетитель выбрал фото, в 72 увидел результат обработки. По всем каналам в GoMVP прошли **10 оплат на 1 990 ₽**. Поисковая кампания за ту же неделю получила 342 клика из 2 476 показов. Директ отнёс к ней 4 визита с целью покупки.
+**Results for 17–23 November 2026.** Yandex Metrica recorded 360 visits. In 145 of them the visitor selected a photo, and in 72 they saw the processed preview. Across all channels, GoMVP processed **10 payments totalling ₽1,990**. The search campaign received 342 clicks from 2,476 impressions that week. Yandex Direct attributed four visits that reached the purchase goal to that campaign.
 
-## Архитектура GoMVP
+## GoMVP architecture
 
-**C4, уровень 1 · контекст системы.** Автор работает в кабинете GoMVP, посетитель взаимодействует с опубликованным сайтом. Платформа связывает оба сценария с генерацией контента, рекламой и оплатой.
+**C4 level 1 · System context.** The creator works in the GoMVP dashboard. Visitors interact with the published site. The platform connects both experiences to content generation, advertising and payments.
 
-<a href="./gomvp-context.png"><img src="./gomvp-context.png" width="620" alt="Контекст GoMVP: автор и посетитель взаимодействуют с платформой, которая обращается к провайдерам ИИ, работает с Директом и Метрикой и получает статус платежа от ЮKassa." /></a>
+<a href="./gomvp-context.en.svg"><img src="./gomvp-context.en.svg" width="620" alt="The creator and the visitor use GoMVP. The platform calls AI providers, works with Yandex Direct and Metrica, and receives payment updates from YooKassa." /></a>
 
-Внутри GoMVP кабинет на Next.js обращается к API на Django. Агентный слой на LangGraph выполняет генерацию по шагам и передаёт прогресс в чат через Redis и SSE. Проекты, версии материалов и заказы хранятся в PostgreSQL.
+Inside GoMVP, the Next.js dashboard calls a Django API. LangGraph runs the generation steps and streams progress to the chat using Redis and server-sent events (SSE). PostgreSQL stores projects, document versions and orders.
 
-## Что можно сделать в GoMVP
+## What you can do in GoMVP
 
-- **Собрать и опубликовать сайт.** Описать задачу в чате, выбрать дизайн, проверить мобильный вид и опубликовать сайт на своём домене или поддомене GoMVP. Текст и изображения можно править прямо в превью.
-- **Проверить спрос.** Собрать анкету, разослать ссылку и посмотреть ответы. Для глубинного интервью платформа помогает сформулировать гипотезы и вопросы, а после встречи разбирает запись по собеседникам.
-- **Запустить рекламу в Яндекс Директе.** По содержанию сайта GoMVP предлагает объявления и ключевые слова. Владелец выбирает регион и недельный бюджет, проверяет черновик и запускает кампанию. Затем видит расходы и стоимость заявки, может поставить показы на паузу или применить предложенные правки. [Как устроен запуск](https://gomvp.ru/docs/how-to/kontekstnaya-reklama)
-- **Посмотреть аналитику.** В кабинете видны источники трафика, нажатия, заявки и конверсия. Для магазина можно проследить путь от визита до оплаты, сравнить каналы и открыть записи посещений, чтобы понять, на каком шаге люди уходят.
-- **Обработать заявки и продажи.** Обращения с формы попадают во «Входящие», владельцу приходят уведомления в Telegram или по почте. Для магазина доступны каталог, корзина, оформление заказа и оплата через собственный кабинет ЮKassa.
-- **Подключить внешние сервисы.** Яндекс Метрика добавляет карту кликов и Вебвизор. Через коннектор MCP можно дать ChatGPT, Claude или редактору кода доступ к выбранному проекту и, например, доработать бизнес-модель из привычного чата.
+- **Build and publish a site.** Describe the task in chat, choose a design, check the mobile layout and publish on a custom domain or a GoMVP subdomain. Text and images are editable directly in the preview.
+- **Test demand.** Create a survey, share the link and review the responses. For in-depth interviews, the platform helps formulate hypotheses and questions, then analyses the recording by speaker.
+- **Launch ads in Yandex Direct.** GoMVP suggests ad copy and keywords based on the site. The owner selects a region and weekly budget, reviews the draft and launches the campaign. They can track spend and cost per lead, pause ads or apply suggested changes. [Campaign setup guide (in Russian)](https://gomvp.ru/docs/how-to/kontekstnaya-reklama)
+- **Review analytics.** The dashboard shows traffic sources, clicks, enquiries and conversion rates. A store owner can follow the path from visit to payment, compare channels and review session recordings to see where visitors leave.
+- **Handle leads and sales.** Form submissions go to the inbox and trigger Telegram or email notifications. Stores can use a catalogue, cart and checkout, with payments going to the owner’s YooKassa merchant account.
+- **Connect other tools.** Yandex Metrica adds click maps and session replay. Through the MCP connector, an owner can grant ChatGPT, Claude or a code editor access to a selected project and refine its business model in a familiar chat.
 
-## Какие артефакты создаёт платформа
+## What the platform produces
 
-Артефакт в GoMVP можно открыть отдельно, обсудить в чате и сохранить в новой версии. Материалы связаны между собой: например, из концепции, анализа рынка и финансовой модели можно собрать презентацию для инвестора.
+Each project document or prototype can be opened on its own, discussed in chat and saved as a new version. Materials can also be combined. For example, a product concept, market analysis and financial model can become an investor presentation.
 
-| Задача | Что получает автор проекта |
+| Task | What the creator gets |
 | --- | --- |
-| Описать идею и аудиторию | Концепцию продукта, портреты целевой аудитории, анализ рынка и конкурентов |
-| Проверить экономику | Бизнес-модель Lean Canvas и финансовую модель с выручкой, расходами и точкой безубыточности |
-| Спроектировать систему | Сценарии использования, диаграммы последовательности, архитектуру C4, схему базы данных и спецификацию API |
-| Показать работающий MVP | Сайт с формой заявки или приложение с логикой и данными |
-| Передать проект команде или инвестору | Документацию по выбранным материалам, например ТЗ или PRD, и питч-презентацию с экспортом в PDF и PowerPoint |
+| Describe the idea and its audience | A product concept, audience profiles, market research and competitor analysis |
+| Test the economics | A Lean Canvas and a financial model covering revenue, costs and the break-even point |
+| Design the system | Use cases, sequence diagrams, C4 architecture, a database schema and an API specification |
+| Show a working MVP | A website with an enquiry form or an app with logic and data |
+| Hand the project to a team or investor | Documentation assembled from selected materials, such as a technical specification or PRD, and a pitch deck exportable to PDF and PowerPoint |
 
-## Как устроена сборка сайта
+## How website generation works
 
-**Как управлять генерацией.** Роутер различает сборку нового сайта и правку существующего. Граф на LangGraph задаёт шаги для выбранной задачи. Результат можно сверить с исходным заданием. Например, если заказчик указал точный заголовок и порядок разделов, после сборки он видит, какие требования выполнены и где нужна правка.
+**Following the brief.** A router distinguishes a new site from an edit to an existing one. A LangGraph workflow sets the steps for that task. The creator can check the output against the brief. If they specified an exact headline and section order, for instance, they can see which requirements were met and where a change is needed.
 
-**Как менять сайт, на который уже приходят люди.** Правка из чата создаёт рабочую версию. Владелец проверяет её в предпросмотре, пока посетители видят опубликованный вариант. Прежнюю версию можно вернуть из истории и опубликовать снова без повторной генерации.
+**Editing a live site.** A change requested in chat creates a working version. The owner checks the preview while visitors keep seeing the published site. An earlier version can be restored from history and republished without running generation again.
 
-**Как разбирать ошибки ИИ.** В Langfuse я смотрю, какой маршрут выбрал агент и что вернула модель на конкретном шаге. Для повторной проверки использую регрессионные сценарии. Один из них проверяет, что после правки страницы ссылки в меню по-прежнему ведут к нужным разделам.
+**Investigating AI errors.** In Langfuse I can inspect the route the agent chose and the model’s response at a particular step. I use regression scenarios to retest changes. One checks that the navigation links still point to the right sections after a page edit.
 
-**Стек проекта** · Python, Django, PostgreSQL, Redis, LangGraph, Langfuse, Next.js и TypeScript.
+**Stack** · Python, Django, PostgreSQL, Redis, LangGraph, Langfuse, Next.js and TypeScript.
 
-[← Все проекты](../../README.md)
+[← All projects](../../README.md)

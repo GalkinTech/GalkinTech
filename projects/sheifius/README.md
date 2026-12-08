@@ -1,31 +1,33 @@
-# Шефиус · Виртуальный официант для ресторанов и баров
+# Shefius · A virtual waiter for restaurants and bars
 
-«Шефиус» помогает гостю сделать заказ и расплатиться за столом, когда ему удобно. В часы пик официанту остаётся больше времени на подачу блюд и помощь гостям: принятый и оплаченный заказ уже есть в кассе.
+**English** · [Русский](README.ru.md)
 
-Гость сканирует QR-код своего стола и открывает Telegram-бота или виджет на сайте ресторана. Голосом или текстом он называет блюда, просит что-нибудь порекомендовать или меняет заказ. Агент сверяется с меню, показывает состав и сумму и даёт ссылку на оплату. Когда платёжный сервис подтвердит оплату, «Шефиус» передаст заказ и сумму предоплаты в кассу на нужный стол.
+Shefius lets guests order and pay at the table when they’re ready. At busy times, the paid order is already in the point-of-sale (POS) system, giving waiting staff more time to serve food and help guests.
 
-<https://shefius.gomvp.site>
+A guest scans the QR code for their table and opens the Telegram bot or the restaurant’s web widget. They can name dishes, ask for a recommendation or change their order by voice or text. The agent checks the menu, shows the items and total, and provides a payment link. Once the payment provider confirms payment, Shefius sends the order and the prepaid amount to the POS against the correct table.
 
-## Что видят гость и кассир
+[Try the demo (in Russian)](https://shefius.gomvp.site) · [Watch the ordering demo with English subtitles](shefius.en.mp4)
 
-| Гость добавляет вторую чашку | Кассир видит оплаченную позицию |
+## What the guest and the cashier see
+
+| The guest adds a second cup | The cashier sees the paid item |
 | --- | --- |
-| ![Виджет показывает две чашки чая на 300 ₽](cart.png) | ![iikoFront показывает чёрный чай за 150 ₽ и нулевой остаток](iiko.jpg) |
-| В демо виджета две чашки стоят 300 ₽. Количество можно изменить до оплаты. | В отдельном тесте гость оплатил в Telegram одну чашку за 150 ₽. В iikoFront появился заказ № 2 на столе № 2 с остатком 0 ₽. |
+| ![The widget shows two cups of tea for ₽300](cart.png) | ![iikoFront shows a ₽150 black tea and a balance of zero](iiko.jpg) |
+| In the widget demo, two teas cost ₽300. The guest can change the quantity before paying. | In a separate test, a guest paid ₽150 for one tea in Telegram. Order 2 appeared at table 2 in iikoFront with ₽0 left to pay. |
 
-На стенде **r_keeper** прошёл тот же путь: после платежа через ЮKassa на столе № 3 появился заказ № 3.1. Касса учла предоплату 50 ₽ один раз, остаток составил 0 ₽.
+I checked the same sequence on an **r_keeper** test system. After a YooKassa payment, order 3.1 appeared at table 3. The POS recorded the ₽50 prepayment once, leaving a balance of ₽0.
 
-## Как связаны системы
+## How the systems connect
 
-![C4, контекст системы. Гость заказывает через Шефиуса и оплачивает заказ у платёжного провайдера. Шефиус сверяет платёж и передаёт оплаченный заказ в кассу ресторана.](context.png)
+![C4 system context. A guest orders through Shefius and pays the payment provider. Shefius verifies the payment and sends the paid order to the restaurant POS.](context.en.svg)
 
-В прототипе я подключил **ЮKassa через MCP**, **iiko через iikoCloud** и **r_keeper через White Server**. Для Robokassa, другого платёжного агрегатора или другой ресторанной системы потребуется отдельный адаптер. При подключении новой точки с уже поддерживаемой системой настраиваются её магазин, меню, столы и тип внешней оплаты.
+For the prototype, I connected **YooKassa via MCP**, **iiko via iikoCloud** and **r_keeper via White Server**. Robokassa, a different payment provider or another POS system would each need a separate adapter. For a new location using a supported system, we configure its merchant account, menu, tables and external payment type.
 
-## Варианты подключения
+## Deployment options
 
-| Где работает «Шефиус» | Что требуется от ресторана |
+| Where Shefius runs | What the restaurant needs |
 | --- | --- |
-| **На нашей инфраструктуре** | Администратор выпускает токен MCP для своего магазина ЮKassa и предоставляет интеграционный доступ к кассе через защищённый канал. Вместе выбираем меню и стол, подключаем бота или виджет и проверяем первый заказ. Деньги поступают в магазин ресторана. |
-| **На вашей инфраструктуре** | Сервис можно развернуть на сервере ресторана (on-premises) или в его облаке. Приложение, база заказов и ключи доступа размещаются в контуре клиента. Для пилота согласуем доступ к кассе, платёжному сервису и выбранному каналу общения. |
+| **On our infrastructure** | The administrator issues an MCP token for the restaurant’s YooKassa merchant account and shares POS integration access over a secure channel. Together we choose a menu and table, connect the bot or widget and check the first order. Payments go to the restaurant’s merchant account. |
+| **On your infrastructure** | The service can run on a restaurant server or in its cloud. The application, order database and access keys stay in the customer’s environment. For a pilot, we agree on access to the POS, the payment service and the chosen communication channel. |
 
-[Обсудить пилот для ресторана](https://shefius.gomvp.site/pilot/) · [Все проекты](../../README.md)
+[Discuss a restaurant pilot (in Russian)](https://shefius.gomvp.site/pilot/) · [← All projects](../../README.md)
