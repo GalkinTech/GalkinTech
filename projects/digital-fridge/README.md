@@ -23,7 +23,7 @@ Group stock by storage location or switch to photo tiles. The first screen shows
 <a href="recognized-iphone.png"><img src="recognized-iphone.png" width="224" alt="Scan result. The flour is already in the cupboard. The actions are Add batch and Open product."></a>
 <a href="batch-iphone.png"><img src="batch-iphone.png" width="224" alt="New batch form with product photo, pack count, expiry date and storage location."></a>
 
-For this capture, I fed a saved photograph of the actual package into a test camera. The app’s barcode reader decoded it and found the item in the local database. The walkthrough ends before the batch is saved.
+I used Playwright to check this flow in a mobile browser. I fed a saved photo of the package into a simulated camera. The app used Apple Vision to decode the barcode, found the item in the local database and opened the new-batch form. The walkthrough ends before the batch is saved.
 
 ## What can I cook, and what should I buy?
 

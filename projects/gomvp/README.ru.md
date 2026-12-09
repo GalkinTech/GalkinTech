@@ -58,6 +58,8 @@
 
 **Как разбирать ошибки ИИ.** В Langfuse я смотрю, какой маршрут выбрал агент и что вернула модель на конкретном шаге. Для повторной проверки использую регрессионные сценарии. Один из них проверяет, что после правки страницы ссылки в меню по-прежнему ведут к нужным разделам.
 
-**Стек проекта** · Python, Django, PostgreSQL, Redis, LangGraph, Langfuse, Next.js и TypeScript.
+**Браузерная автоматизация.** Я разработал сервис на FastAPI и Playwright. Он открывает страницы в Chromium и делает скриншоты. Playwright также запускает в GitHub Actions сквозные тесты входа и сценариев OAuth. При сбое сохраняются трейсы и видео.
+
+**Стек проекта** · Python, Django, PostgreSQL, Redis, LangGraph, Langfuse, Next.js, TypeScript, FastAPI и Playwright.
 
 [← Все проекты](../../README.ru.md)

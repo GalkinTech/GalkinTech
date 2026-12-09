@@ -58,6 +58,8 @@ Each project document or prototype can be opened on its own, discussed in chat a
 
 **Investigating AI errors.** In Langfuse I can inspect the route the agent chose and the model’s response at a particular step. I use regression scenarios to retest changes. One checks that the navigation links still point to the right sections after a page edit.
 
-**Stack** · Python, Django, PostgreSQL, Redis, LangGraph, Langfuse, Next.js and TypeScript.
+**Browser automation.** I built a FastAPI and Playwright service that opens pages in Chromium and captures screenshots. Playwright also runs end-to-end sign-in and OAuth tests in GitHub Actions. Failed runs retain traces and video.
+
+**Stack** · Python, Django, PostgreSQL, Redis, LangGraph, Langfuse, Next.js, TypeScript, FastAPI and Playwright.
 
 [← All projects](../../README.md)

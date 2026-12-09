@@ -13,7 +13,7 @@ The watchlist shows which items have reached their target. Tap the coffee to see
 
 [Watchlist](watchlist-iphone.png) · [Coffee price history](price-iphone.png)
 
-*Screens from the Telegram Mini App. The store names and prices are examples.*
+*I used Playwright to capture the Telegram Mini App in a mobile viewport. I supplied sample prices and checked that the product details opened from the watchlist.*
 
 ## Comparing offers
 
