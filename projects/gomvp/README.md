@@ -1,6 +1,6 @@
 # GoMVP · An AI platform for testing business ideas
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · *Since 2024*
 
 An entrepreneur describes a service in chat, chooses a design and publishes a website. When a visitor submits an enquiry, it appears in the dashboard and the owner gets a notification in Telegram or by email. In the same project, the owner can research the market, build a business model and prototype an app.
 

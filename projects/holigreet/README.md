@@ -1,6 +1,6 @@
 # HoliGreet · Birthday greetings bot
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · *2024-2026*
 
 When a friend’s birthday is coming up, HoliGreet sends a Telegram reminder. In the same chat you can describe the greeting you have in mind, or send a photo and choose a style for a card. I built a Mini App for people who want finer control over the wording or want to share a gift list.
 

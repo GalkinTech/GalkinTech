@@ -1,6 +1,6 @@
 # Bank-in-a-Box
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · *2025*
 
 I built a three-bank sandbox for VTB’s API hackathon. Teams could get a customer’s consent to access accounts, make transfers and check how the balances changed. I published the bank template on GitHub so participants could deploy their own instance.
 

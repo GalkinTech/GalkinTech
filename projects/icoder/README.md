@@ -1,6 +1,6 @@
 # iCoder · Online coding school for kids
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · *2015-2017*
 
 iCoder helped school students learn C and Python and prepare for programming competitions. They could watch a lesson, try an example and submit a solution for automatic checking, all in the browser.
 

@@ -1,6 +1,6 @@
 # Shefius · A virtual waiter for restaurants and bars
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · *2026*
 
 Shefius lets guests order and pay at the table when they’re ready. At busy times, the paid order is already in the point-of-sale (POS) system, giving waiting staff more time to serve food and help guests.
 

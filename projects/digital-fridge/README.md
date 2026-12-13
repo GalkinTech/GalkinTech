@@ -1,6 +1,6 @@
 # Digital Fridge · Home food inventory
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · *2026*
 
 How much rice flour is left in the cupboard? Point your phone at the barcode and the app finds the item in your home inventory. You can check the remaining quantity, add a new batch with its own expiry date or see which recipes you have the ingredients for.
 

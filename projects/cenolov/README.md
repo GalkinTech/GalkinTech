@@ -1,6 +1,6 @@
 # Cenolov · Price tracker
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · *2026*
 
 Add an item in Telegram and set the price you’re willing to pay. Cenolov tracks offers from different stores, factors in promotions and sends an alert when an offer meets your target.
 
