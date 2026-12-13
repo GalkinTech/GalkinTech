@@ -9,6 +9,7 @@ I build digital products and use AI to solve product problems. I’m currently b
 | Project | Description |
 | --- | --- |
 | [**GoMVP - AI website and app builder**](projects/gomvp/README.md) | Entrepreneurs describe a service in chat, build a website or app prototype, and publish a site that can take enquiries and payments. |
+| [**iCoder - online coding school for kids**](projects/icoder/README.md) | Students learned C and Python and solved programming contest problems in the browser. The platform checked their solutions automatically. |
 | [**Shefius - AI ordering assistant for restaurants**](projects/sheifius/README.md) | Guests order by voice or text and pay at the table. Shefius checks the menu and sends the paid order to the restaurant’s POS system. |
 | [**Digital Fridge - home food inventory**](projects/digital-fridge/README.md) | Scan a barcode to check what’s in your kitchen, how much is left and when it expires. The app uses your inventory to suggest what to cook or buy. |
 | [**Cenolov - price tracker**](projects/cenolov/README.md) | A Telegram assistant that compares prices across stores, factors in promotions and alerts shoppers when an item reaches their target price. |
@@ -27,6 +28,7 @@ I build digital products and use AI to solve product problems. I’m currently b
 | Проект | Описание |
 | --- | --- |
 | [**GoMVP - ИИ-конструктор сайтов и приложений**](projects/gomvp/README.ru.md) | Предприниматель описывает услугу в чате, собирает сайт или прототип приложения. На опубликованном сайте можно принимать заявки и оплату. |
+| [**iCoder - онлайн-школа программирования для детей**](projects/icoder/README.ru.md) | Школьники изучали C и Python и решали олимпиадные задачи прямо в браузере. Платформа автоматически проверяла решения. |
 | [**Шефиус - ИИ-агент для ресторанов**](projects/sheifius/README.ru.md) | Гость заказывает голосом или в чате и платит за столом. Шефиус сверяет заказ с меню и передаёт его в кассу после оплаты. |
 | [**Цифровой холодильник - учёт продуктов**](projects/digital-fridge/README.ru.md) | По штрихкоду на упаковке можно узнать, сколько продукта осталось дома и когда истечёт срок годности. Приложение учитывает запасы и подсказывает, что приготовить или докупить. |
 | [**Ценолов**](projects/cenolov/README.ru.md) | Помощник в Telegram сравнивает цены в магазинах с учётом акций и сообщает, когда товар можно купить по заданной цене. |
